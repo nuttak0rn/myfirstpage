@@ -1,0 +1,35 @@
+h1 {
+    background-color: rgb(48, 48, 48);
+    color: white;
+}
+
+#prep {
+    color: blue
+}
+#cooking {
+    color: blue;
+}
+#level {
+    color: green;
+}
+#heat {
+    color: red;
+}
+#tradi {
+    font-family: 'Courier New', Courier, monospace;
+}
+#cake {
+    border: 1px solid black;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+#lemon {
+    border: 1px solid black;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+#www {
+    background-color: rgb(217, 217, 217);
+    padding-left: 150px;
+    padding-right: 150px;
+}
